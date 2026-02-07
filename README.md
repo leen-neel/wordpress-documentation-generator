@@ -13,7 +13,7 @@ WP_PASSWORD=
 GOOGLE_GENERATIVE_AI_API_KEY=
 ```
 
-3. Install dependancies with Bun
+3. Install dependencies with Bun
 
 ```
 bun i
@@ -24,3 +24,5 @@ bun i
 ```
 bun doc:generate
 ```
+
+The handover document is saved to `handover.md`
